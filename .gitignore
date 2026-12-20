@@ -1,0 +1,23 @@
+# Local archives & unpacked game assets (never commit)
+_old/
+unpacked/
+PROJECT_INDEX.md
+
+# Build & packaging outputs
+build/
+dist/
+*.spec
+*.exe
+data
+data.*
+*.res
+*.thbdb_trainer_backup
+.thbdb_trainer_installed
+
+# Python & temp
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.vscode/
+.idea/
